@@ -49,13 +49,6 @@ github.com/garvvasudeva0920
 Becoming a Cloud & DevOps Engineer 🚀    
 
 ---
----
-
-## 📊 GitHub Stats
-
-![Garv's GitHub stats](https://github-readme-stats.vercel.app/api?username=garvvasudeva0920&show_icons=true&theme=tokyonight)
-
----
 
 ## 🔥 GitHub Streak
 
