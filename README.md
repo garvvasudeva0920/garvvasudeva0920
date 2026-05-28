@@ -1,5 +1,8 @@
 # Hi 👋 I'm Garv Vasudeva
 
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=38BDF8&size=28&center=true&vCenter=true&width=700&lines=Cloud+Computing+Student;AWS+%7C+Linux+%7C+DevOps;Future+Cloud+Engineer+🚀)
+
+
 ## 🚀 Cloud Computing Student
 
 Passionate about:
