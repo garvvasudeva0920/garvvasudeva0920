@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi 👋 I'm Garv Vasudeva
 
-<!--
-**garvvasudeva0920/garvvasudeva0920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Cloud Computing Student
 
-Here are some ideas to get you started:
+Passionate about:
+- AWS Cloud
+- Linux
+- Networking
+- DevOps
+- Cloud Infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔥 Current Skills
+
+- AWS EC2
+- AWS S3
+- IAM
+- Security Groups
+- Linux
+- Nginx
+- SSH
+- Networking Fundamentals
+
+---
+
+## 🚀 Projects
+
+### AWS EC2 Website Hosting
+Hosted live website using AWS EC2 and Nginx.
+
+### AWS S3 Static Website Hosting
+Deployed static portfolio website using Amazon S3.
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn:
+linkedin.com/in/garv-vasudeva20
+
+- GitHub:
+github.com/garvvasudeva0920
+
+---
+
+## 😎 Current Goal
+
+Becoming a Cloud & DevOps Engineer 🚀
